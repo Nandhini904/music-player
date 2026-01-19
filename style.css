@@ -1,0 +1,43 @@
+body {
+  background: #121212;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.player {
+  width: 300px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.controls button {
+  font-size: 20px;
+  margin: 10px;
+}
+
+.progress-container {
+  background: #555;
+  height: 6px;
+  cursor: pointer;
+}
+
+.progress {
+  background: #1db954;
+  height: 100%;
+  width: 0%;
+}
+
+#playlist li {
+  cursor: pointer;
+  padding: 5px;
+}
+
+#playlist li.active {
+  color: #1db954;
+}
